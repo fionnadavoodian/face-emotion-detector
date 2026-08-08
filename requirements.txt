@@ -1,4 +1,4 @@
 opencv-python
 deepface
 tensorflow
-numpy
+numpy<2.3
